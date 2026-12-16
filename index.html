@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Med-X | Hospital Appointment</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-heart-pulse"></i>
+                Med - X<span>+</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#doctors">Doctors</a>
+                <a href="#services">Services</a>
+                <a href="#appointment">Appointment</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-btn" id="themeBtn"
+                    aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="#appointment" class="nav-btn">
+                    Book Appointment
+                </a>
+
+                <button class="menu-btn" id="menuBtn"
+                    aria-label="Open navigation">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="tag">
+                    <i class="fa-solid fa-heart"></i>
+                    YOUR HEALTH, OUR PRIORITY
+                </span>
+
+                <h1>
+                    Your Health Is Our
+                    <span>Greatest Priority.</span>
+                </h1>
+
+                <p>
+                    Get access to experienced doctors, advanced
+                    medical facilities, and quality healthcare.
+                    Book your appointment easily and take the
+                    first step towards a healthier life.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#appointment" class="primary-btn">
+                        Book Appointment
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#doctors" class="secondary-btn">
+                        Explore Doctors
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <h3>25+</h3>
+                        <p>Expert Doctors</p>
+                    </div>
+
+                    <div>
+                        <h3>15+</h3>
+                        <p>Departments</p>
+                    </div>
+
+                    <div>
+                        <h3>10K+</h3>
+                        <p>Happy Patients</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=900"
+                alt="Professional female doctor">
+
+                <div class="floating-card">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div>
+                        <h4>Easy Appointment</h4>
+                        <p>Book your visit online</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <div class="container about-content">
+
+            <div class="about-image">
+                <img
+                src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=900"
+                alt="Modern hospital">
+            </div>
+
+            <div class="about-text">
+
+                <span class="section-tag">ABOUT OUR HOSPITAL</span>
+
+                <h2>We Care About Your Health And Wellbeing</h2>
+
+                <p>
+                    MediCare is a modern healthcare platform
+                    dedicated to providing quality medical
+                    services. Our experienced medical team
+                    works to ensure that every patient receives
+                    professional and compassionate care.
+                </p>
+
+                <div class="about-points">
+
+                    <p>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Experienced Medical Professionals
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Modern Medical Equipment
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Patient-Centered Healthcare
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Easy Online Appointment Booking
+                    </p>
+
+                </div>
+
+                <a href="#services" class="primary-btn">
+                    Explore Services
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services section" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">OUR SERVICES</span>
+                <h2>Healthcare Services We Provide</h2>
+                <p>
+                    Complete medical care for you and your family.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <h3>Cardiology</h3>
+                    <p>Heart health checkups, diagnosis and treatment.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>Neurology</h3>
+                    <p>Diagnosis and treatment of nervous system disorders.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fa-solid fa-tooth"></i>
+                    <h3>Dentistry</h3>
+                    <p>Complete dental care and oral health services.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fa-solid fa-eye"></i>
+                    <h3>Ophthalmology</h3>
+                    <p>Eye examinations and vision care services.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fa-solid fa-baby"></i>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized medical care for children.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fa-solid fa-bone"></i>
+                    <h3>Orthopedics</h3>
+                    <p>Bone, joint and muscle treatment services.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DOCTORS SECTION -->
+    <section class="doctors section" id="doctors">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-tag">OUR SPECIALISTS</span>
+                <h2>Meet Our Expert Doctors</h2>
+                <p>Choose the right specialist for your healthcare needs.</p>
+            </div>
+
+            <div class="doctor-tools">
+
+                <input type="text" id="doctorSearch"
+                placeholder="Search doctor or specialization...">
+
+                <select id="specializationFilter">
+                    <option value="all">All Specializations</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Neurology">Neurology</option>
+                    <option value="Dentistry">Dentistry</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                    <option value="Orthopedics">Orthopedics</option>
+                    <option value="Ophthalmology">Ophthalmology</option>
+                </select>
+
+            </div>
+
+            <div class="doctor-grid" id="doctorGrid">
+
+                <div class="doctor-card" data-name="Aarav Sharma"
+                    data-specialization="Cardiology">
+
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500"
+                    alt="Dr. Aarav Sharma">
+
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Cardiology</span>
+                        <h3>Dr. Aarav Sharma</h3>
+                        <p>12 Years Experience</p>
+
+                        <div class="doctor-bottom">
+                            <strong>₹800</strong>
+                            <button class="book-btn" data-doctor="Dr. Aarav Sharma">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="doctor-card" data-name="Priya Patel"
+                    data-specialization="Neurology">
+
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=500"
+                    alt="Dr. Priya Patel">
+
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Neurology</span>
+                        <h3>Dr. Priya Patel</h3>
+                        <p>10 Years Experience</p>
+
+                        <div class="doctor-bottom">
+                            <strong>₹1000</strong>
+                            <button class="book-btn" data-doctor="Dr. Priya Patel">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="doctor-card" data-name="Rahul Verma"
+                    data-specialization="Dentistry">
+
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500"
+                    alt="Dr. Rahul Verma">
+
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Dentistry</span>
+                        <h3>Dr. Rahul Verma</h3>
+                        <p>8 Years Experience</p>
+
+                        <div class="doctor-bottom">
+                            <strong>₹600</strong>
+                            <button class="book-btn" data-doctor="Dr. Rahul Verma">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="doctor-card" data-name="Sneha Deshmukh"
+                    data-specialization="Pediatrics">
+
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500"
+                    alt="Dr. Sneha Deshmukh">
+
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Pediatrics</span>
+                        <h3>Dr. Sneha Deshmukh</h3>
+                        <p>9 Years Experience</p>
+
+                        <div class="doctor-bottom">
+                            <strong>₹700</strong>
+                            <button class="book-btn" data-doctor="Dr. Sneha Deshmukh">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="doctor-card" data-name="Vikram Joshi"
+                    data-specialization="Orthopedics">
+
+                    <img src="https://images.unsplash.com/photo-1622902046580-2b47f47f5471?w=500"
+                    alt="Dr. Vikram Joshi">
+
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Orthopedics</span>
+                        <h3>Dr. Vikram Joshi</h3>
+                        <p>15 Years Experience</p>
+
+                        <div class="doctor-bottom">
+                            <strong>₹900</strong>
+                            <button class="book-btn" data-doctor="Dr. Vikram Joshi">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="doctor-card" data-name="Ananya Rao"
+                    data-specialization="Ophthalmology">
+
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=500"
+                    alt="Dr. Ananya Rao">
+
+                    <div class="doctor-info">
+                        <span class="doctor-specialty">Ophthalmology</span>
+                        <h3>Dr. Ananya Rao</h3>
+                        <p>7 Years Experience</p>
+
+                        <div class="doctor-bottom">
+                            <strong>₹500</strong>
+                            <button class="book-btn" data-doctor="Dr. Ananya Rao">
+                                Book Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="no-results" id="noResults">
+                No doctors found. Try another search.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPOINTMENT SECTION -->
+    <section class="appointment section" id="appointment">
+
+        <div class="container appointment-container">
+
+            <div class="appointment-text">
+
+                <span class="section-tag">BOOK YOUR VISIT</span>
+
+                <h2>Schedule Your Appointment Today</h2>
+
+                <p>
+                    Fill in your details and choose your preferred
+                    doctor, date and time to request an appointment.
+                </p>
+
+                <div class="appointment-feature">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div>
+                        <h4>Easy Booking</h4>
+                        <p>Book your appointment in a few steps.</p>
+                    </div>
+                </div>
+
+                <div class="appointment-feature">
+                    <i class="fa-solid fa-user-doctor"></i>
+                    <div>
+                        <h4>Expert Doctors</h4>
+                        <p>Choose from experienced specialists.</p>
+                    </div>
+                </div>
+
+                <div class="appointment-feature">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <h4>Flexible Timing</h4>
+                        <p>Select a convenient appointment time.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <form class="appointment-form" id="appointmentForm">
+
+                <h3>Book An Appointment</h3>
+
+                <div class="form-group">
+                    <label for="patientName">Full Name</label>
+                    <input type="text" id="patientName"
+                    placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="patientEmail">Email Address</label>
+                        <input type="email" id="patientEmail"
+                        placeholder="Enter email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="patientPhone">Phone Number</label>
+                        <input type="tel" id="patientPhone"
+                        placeholder="10-digit number"
+                        pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="doctorSelect">Select Doctor</label>
+                        <select id="doctorSelect" required>
+                            <option value="">Choose Doctor</option>
+                            <option>Dr. Aarav Sharma</option>
+                            <option>Dr. Priya Patel</option>
+                            <option>Dr. Rahul Verma</option>
+                            <option>Dr. Sneha Deshmukh</option>
+                            <option>Dr. Vikram Joshi</option>
+                            <option>Dr. Ananya Rao</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Appointment Date</label>
+                        <input type="date" id="appointmentDate" required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentTime">Appointment Time</label>
+                    <select id="appointmentTime" required>
+                        <option value="">Select Time Slot</option>
+                        <option>09:00 AM - 09:30 AM</option>
+                        <option>10:00 AM - 10:30 AM</option>
+                        <option>11:00 AM - 11:30 AM</option>
+                        <option>12:00 PM - 12:30 PM</option>
+                        <option>02:00 PM - 02:30 PM</option>
+                        <option>03:00 PM - 03:30 PM</option>
+                        <option>04:00 PM - 04:30 PM</option>
+                        <option>05:00 PM - 05:30 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="patientMessage">Reason for Appointment</label>
+                    <textarea id="patientMessage"
+                    placeholder="Describe your health concern..."
+                    rows="3" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Confirm Appointment
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONFIRMATION POPUP -->
+    <div class="modal" id="confirmationModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+            <h2>Appointment Requested!</h2>
+
+            <p>Your appointment request has been recorded.</p>
+
+            <div class="booking-details" id="bookingDetails"></div>
+
+            <button class="primary-btn" id="doneBtn">
+                Done
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    MediCare<span>+</span>
+                </a>
+
+                <p>
+                    Your health is our priority.
+                    Providing better healthcare for everyone.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#doctors">Our Doctors</a>
+                <a href="#services">Services</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Maharashtra, India</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-envelope"></i> info@medicare.com</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 MediCare+. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
